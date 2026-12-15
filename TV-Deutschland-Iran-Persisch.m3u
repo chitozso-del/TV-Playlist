@@ -1029,7 +1029,7 @@ https://metafilmhls.wns.live/hls/stream.m3u8
 https://metafilmhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="NamayeshTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Namayesh_TV_logo.svg/960px-Namayesh_TV_logo.svg.png" group-title="Persisch | Filme & Serien",Namayesh TV (1080p)
 https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8
-#EXTINF:-1 tvg-id="PersianaChina.fr" tvg-name="Persiana China" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/PersianaChina.fr.png" group-title="Persisch | Filme & Serien" tvg-language="fas" tvg-quality="HD",Persiana China | پرشیانا چین
+#EXTINF:-1 tvg-id="PersianaChina.fr" tvg-name="Persiana China" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/PersianaChina.fr.png" group-title="Persisch | Filme & Serien" tvg-language="far;zho" tvg-quality="HD",Persiana China | پرشیانا چین
 https://chinahls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PersianaCinema.fr@SD" tvg-logo="https://i.imgur.com/hgIro9r.png" group-title="Persisch | Filme & Serien",Persiana Cinema
 https://cinehls.persiana.live/hls/stream.m3u8
@@ -1091,7 +1091,7 @@ https://pmchls.wns.live/hls/stream.m3u8
 https://pmcrohls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PMCRoyale.ae" tvg-name="PMC Royale" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/PMCRoyale.ae.png" group-title="Persisch | Musik" tvg-language="fas" tvg-quality="SD",PMC Royale | پی‌ام‌سی رویال
 https://pmcrohls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="PMC.ae" tvg-name="PMC" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/PMC.ae.png" group-title="Persisch | Musik" tvg-language="fas" tvg-quality="SD",PMC | پی‌ام‌سی
+#EXTINF:-1 tvg-id="PMC.ae" tvg-name="PMC" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/PMC.ae.png" group-title="Persisch | Musik" tvg-language="fas" tvg-quality="FHD",PMC | پی‌ام‌سی
 https://pmchls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="RJTV.us" tvg-name="Radio Javan" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/RJTV.us.png" group-title="Persisch | Musik" tvg-language="fas" tvg-quality="FHD",Radio Javan | رادیو جوان
 https://rjtvhls.wns.live/hls/stream.m3u8
